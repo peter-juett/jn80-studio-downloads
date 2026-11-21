@@ -1,0 +1,49 @@
+# JN-80 Studio: downloads
+
+Free companion app for the **Behringer JN-80**. It shows the whole front panel on your computer, follows the knobs you turn on the synth, lets you control the synth from the screen, includes a MIDI monitor, a chord-naming keyboard you can click to play, and can read all your patches and save them to a backup file.
+
+**It never saves or overwrites patches in the synth's memory.** It only changes the live sound (control changes, patch select and notes) and reads patches from the synth. It runs on your own computer and needs no internet.
+
+## Download
+Go to **[Releases](../../releases/latest)** and download **JN-80-Studio-mac.zip** (Mac) or **JN-80-Studio-windows.zip** (Windows).
+
+## What you need
+- A Behringer JN-80 connected to your computer with a USB cable (switch it on first).
+- A Mac or a Windows PC. No other software is needed.
+
+## Mac
+
+1. Download **JN-80-Studio-mac.zip** and double-click it to unzip. You get an app called **JN-80 Studio**.
+2. Drag it into your **Applications** folder (or anywhere you like).
+3. Double-click it. macOS will say it "Not Opened" because the app is not signed by Apple. This is expected. Click **Done** (not "Move to Trash").
+4. Open **System Settings > Privacy & Security** and scroll to the bottom. Next to the message about "JN-80 Studio" click **Open Anyway**, enter your Mac password or use Touch ID, then click **Open**.
+5. From now on a normal double-click works.
+
+If macOS says the app is "damaged": it is not, this is the download quarantine flag. Open Terminal and run this, then try again (change the path if the app is somewhere else):
+
+    xattr -cr /Applications/"JN-80 Studio.app"
+
+## Windows
+
+1. Download **JN-80-Studio-windows.zip**, right-click it and choose **Extract All**.
+2. Open the folder and double-click **JN-80 Studio.exe**.
+3. If a blue "Windows protected your PC" box appears, click **More info**, then **Run anyway**. This appears because the app is not signed with a paid certificate.
+
+## Using it
+- Your browser opens on Studio. When the synth is found, **JN-80 connected** turns green and the panel follows the knobs you turn.
+- Open **Patches > Read all patches from synth** to load your patches into Studio, then **Patches > Save all patches** to keep a backup file.
+- Click **Quit** in the top bar when you are finished.
+- Your settings and backups are kept in your user folder:
+  - Mac: `~/Library/Application Support/JN-80 Studio`
+  - Windows: `%APPDATA%\JN-80 Studio`
+
+## Linux
+There is no packaged app. Studio runs from source: install Python 3 and `pip install -r requirements.txt`, then run `python3 jn80_studio.py`.
+
+## Trouble?
+- **"JN-80 not found":** switch the synth on, check the USB cable, and close any other program that uses its MIDI port (your music software, for example). Then reload the page.
+- **The page is blank:** make sure no other copy of Studio is running, then start it again.
+- **Anything else:** please report it at the project page with what you saw.
+
+---
+This is an independent, unofficial project and is not made or endorsed by Behringer. Patch files are not included. Keep your own backups.

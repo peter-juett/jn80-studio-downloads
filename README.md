@@ -1,8 +1,8 @@
 # JN-80 Studio: downloads
 
-Free companion app for the **Behringer JN-80**. It shows the whole front panel on your computer, follows the knobs you turn on the synth, lets you control the synth from the screen, includes a MIDI monitor, a chord-naming keyboard you can click to play, and can read all your patches and save them to a backup file.
+Free companion app for the **Behringer JN-80**. It shows the whole front panel on your computer, follows the knobs you turn on the synth, lets you control the synth from the screen, includes a MIDI monitor, a chord-naming keyboard you can click to play, and can read all your patches, save them to a backup file, and send a patch from a `.syx` file to the synth.
 
-**It never saves or overwrites patches in the synth's memory.** It only changes the live sound (control changes, patch select and notes) and reads patches from the synth. It runs on your own computer and needs no internet.
+**It only changes the patches stored in your synth when you choose Patches > Send patch to synth and confirm.** Before replacing a patch it keeps a copy of the old one, and afterwards it reads the slot back to check. Everything else changes only the live sound (control changes, patch select and notes) or reads patches from the synth. It runs on your own computer and needs no internet. Tested on Mac and Windows with a Behringer JN-80.
 
 ## Download
 Go to **[Releases](../../releases/latest)** and download **JN-80-Studio-mac.zip** (Mac) or **JN-80-Studio-windows.zip** (Windows).
@@ -32,6 +32,7 @@ If macOS says the app is "damaged": it is not, this is the download quarantine f
 ## Using it
 - Your browser opens on Studio. When the synth is found, **JN-80 connected** turns green and the panel follows the knobs you turn.
 - Open **Patches > Read all patches from synth** to load your patches into Studio, then **Patches > Save all patches** to keep a backup file.
+- To put a patch from a `.syx` file into the synth, use **Patches > Load patch(es)**, then **Patches > Send patch to synth**, and type the address to send it to (A01 to T20). It replaces what is stored there, so keep a full backup first.
 - Click **Quit** in the top bar when you are finished.
 - Your settings and backups are kept in your user folder:
   - Mac: `~/Library/Application Support/JN-80 Studio`
